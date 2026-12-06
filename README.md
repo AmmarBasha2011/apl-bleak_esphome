@@ -24,7 +24,7 @@ pip install bleak-esphome
 
 ## الكلمات اللي بتضيفها
 
-**69 عنصراً عربياً** (الدوال: 48، الثوابت: 21).
+**63 عنصراً عربياً** (الدوال: 43، الثوابت: 20).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -71,11 +71,6 @@ pip install bleak-esphome
 | `بليك_يسفوم_باكيند_كلينت_ESP_هوم_كلينت_ونبير` | `bleak_esphome.backend.client.ESPHomeClient.unpair` | دالة |
 | `بليك_يسفوم_باكيند_كلينت_ابي_خطأ_اس_بليك_خطأ` | `bleak_esphome.backend.client.api_error_as_bleak_error` | دالة |
 | `بليك_يسفوم_كونيكت_كونيكت_سكانير` | `bleak_esphome.connect.connect_scanner` | دالة |
-| `بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير` | `bleak_esphome.connection_manager.APIConnectionManager` | دالة |
-| `بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير_إيقاف` | `bleak_esphome.connection_manager.APIConnectionManager.stop` | دالة |
-| `بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير_بدء` | `bleak_esphome.connection_manager.APIConnectionManager.start` | دالة |
-| `بليك_يسفوم_كونيكتيون_ماناجير_ESP_هوم_بدء_ابورتيد` | `bleak_esphome.connection_manager.ESPHomeStartAborted` | دالة |
-| `بليك_يسفوم_كونيكتيون_ماناجير_ESP_هوم_ديفيك_إعداد` | `bleak_esphome.connection_manager.ESPHomeDeviceConfig` | دالة |
 | `بليك_يسفوم_باكيند_ديفيك_MAX_تراكيد_ونانسويريد_كونيكتس` | `bleak_esphome.backend.device.MAX_TRACKED_UNANSWERED_CONNECTS` | ثابت |
 | `بليك_يسفوم_باكيند_ديفيك_TYPE_تشيكينج` | `bleak_esphome.backend.device.TYPE_CHECKING` | ثابت |
 | `بليك_يسفوم_باكيند_ذاكرة_مؤقتة_MAX_مخزّن_سيرفيسيس` | `bleak_esphome.backend.cache.MAX_CACHED_SERVICES` | ثابت |
@@ -96,4 +91,3 @@ pip install bleak-esphome
 | `بليك_يسفوم_باكيند_كلينت_كونيكت_مهلة_WARN_ثريشولد` | `bleak_esphome.backend.client.CONNECT_TIMEOUT_WARN_THRESHOLD` | ثابت |
 | `بليك_يسفوم_باكيند_كلينت_كونيكت_مهلة_WARN_كرر_محاولات` | `bleak_esphome.backend.client.CONNECT_TIMEOUT_WARN_REPEAT_ATTEMPTS` | ثابت |
 | `بليك_يسفوم_كونيكت_TYPE_تشيكينج` | `bleak_esphome.connect.TYPE_CHECKING` | ثابت |
-| `بليك_يسفوم_كونيكتيون_ماناجير_TYPE_تشيكينج` | `bleak_esphome.connection_manager.TYPE_CHECKING` | ثابت |
