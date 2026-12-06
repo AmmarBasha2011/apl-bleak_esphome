@@ -1,0 +1,39 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير",
+   "path": "bleak_esphome.connection_manager.APIConnectionManager"
+  },
+  {
+   "name": "بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير_إيقاف",
+   "path": "bleak_esphome.connection_manager.APIConnectionManager.stop"
+  },
+  {
+   "name": "بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير_بدء",
+   "path": "bleak_esphome.connection_manager.APIConnectionManager.start"
+  },
+  {
+   "name": "بليك_يسفوم_كونيكتيون_ماناجير_ESP_هوم_بدء_ابورتيد",
+   "path": "bleak_esphome.connection_manager.ESPHomeStartAborted"
+  },
+  {
+   "name": "بليك_يسفوم_كونيكتيون_ماناجير_ESP_هوم_ديفيك_إعداد",
+   "path": "bleak_esphome.connection_manager.ESPHomeDeviceConfig"
+  },
+  {
+   "name": "بليك_يسفوم_كونيكتيون_ماناجير_TYPE_تشيكينج",
+   "path": "bleak_esphome.connection_manager.TYPE_CHECKING"
+  }
+ ],
+ "words_after": 63,
+ "funcs": 43,
+ "consts": 20,
+ "import_modules": [
+  "bleak_esphome",
+  "bleak_esphome.backend.cache",
+  "bleak_esphome.backend.client",
+  "bleak_esphome.backend.device",
+  "bleak_esphome.backend.scanner",
+  "bleak_esphome.connect"
+ ]
+}
