@@ -52,11 +52,6 @@ BLEAK_ESPHOME_FUNCS = {
     "بليك_يسفوم_باكيند_كلينت_ESP_هوم_كلينت_ونبير": "bleak_esphome.backend.client.ESPHomeClient.unpair",
     "بليك_يسفوم_باكيند_كلينت_ابي_خطأ_اس_بليك_خطأ": "bleak_esphome.backend.client.api_error_as_bleak_error",
     "بليك_يسفوم_كونيكت_كونيكت_سكانير": "bleak_esphome.connect.connect_scanner",
-    "بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير": "bleak_esphome.connection_manager.APIConnectionManager",
-    "بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير_إيقاف": "bleak_esphome.connection_manager.APIConnectionManager.stop",
-    "بليك_يسفوم_كونيكتيون_ماناجير_API_كونيكتيون_ماناجير_بدء": "bleak_esphome.connection_manager.APIConnectionManager.start",
-    "بليك_يسفوم_كونيكتيون_ماناجير_ESP_هوم_بدء_ابورتيد": "bleak_esphome.connection_manager.ESPHomeStartAborted",
-    "بليك_يسفوم_كونيكتيون_ماناجير_ESP_هوم_ديفيك_إعداد": "bleak_esphome.connection_manager.ESPHomeDeviceConfig",
 }
 
 BLEAK_ESPHOME_CONSTS = {
@@ -80,10 +75,9 @@ BLEAK_ESPHOME_CONSTS = {
     "بليك_يسفوم_باكيند_كلينت_كونيكت_مهلة_WARN_ثريشولد": "bleak_esphome.backend.client.CONNECT_TIMEOUT_WARN_THRESHOLD",
     "بليك_يسفوم_باكيند_كلينت_كونيكت_مهلة_WARN_كرر_محاولات": "bleak_esphome.backend.client.CONNECT_TIMEOUT_WARN_REPEAT_ATTEMPTS",
     "بليك_يسفوم_كونيكت_TYPE_تشيكينج": "bleak_esphome.connect.TYPE_CHECKING",
-    "بليك_يسفوم_كونيكتيون_ماناجير_TYPE_تشيكينج": "bleak_esphome.connection_manager.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['bleak_esphome', 'bleak_esphome.backend.cache', 'bleak_esphome.backend.client', 'bleak_esphome.backend.device', 'bleak_esphome.backend.scanner', 'bleak_esphome.connect', 'bleak_esphome.connection_manager']
+IMPORT_MODULES = ["bleak_esphome", "bleak_esphome.backend.cache", "bleak_esphome.backend.client", "bleak_esphome.backend.device", "bleak_esphome.backend.scanner", "bleak_esphome.connect"]
 IMPORT_CHECK = r"(?<![\w.])(?:bleak_esphome)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
