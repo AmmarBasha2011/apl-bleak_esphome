@@ -1,20 +1,20 @@
 {
-  "name": "bleak_esphome",
-  "package": "bleak-esphome",
-  "version": "1.0.0",
-  "title": "مكتبة bleak_esphome — مكتبة bleak_esphome للغة APL للغة APL",
-  "description": "مكتبة bleak_esphome للغة APL. كلمات عربية للغة APL تلف حزمة bleak_esphome.",
-  "entry": "bleak_esphome_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bleak-esphome"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bleak_esphome"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bleak_esphome"
+ "name": "bleak_esphome",
+ "package": "bleak-esphome",
+ "version": "1.0.0",
+ "title": "مكتبة bleak_esphome للغة APL",
+ "description": "مكتبة bleak_esphome للغة APL. كلمات عربية للغة APL تلف حزمة bleak_esphome.",
+ "entry": "bleak_esphome_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bleak-esphome"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bleak_esphome"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bleak_esphome"
 }
