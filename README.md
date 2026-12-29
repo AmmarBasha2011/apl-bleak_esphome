@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة bleak_esphome للغة APL
 
 مكتبة bleak_esphome للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bleak_esphome`.
